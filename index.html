@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-up Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="image">
+        <img src="ship.png" alt="A ship">
+        <div id="odin">
+            <img src="odin.png" alt="Odin symbol">ODIN
+        </div>
+        <div id="credit">Illustration by <a href="https://unsplash.com/@graficon/illustrations">Graficon Stuff</a> on <a href="https://unsplash.com/">Unsplash</a></div>
+    </div>
+    <div id="container">
+        <div id="top">
+            <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.
+                Sign up <em>now</em> to get started.</p>
+            <p>You <em>know</em> you want to.</p>
+        </div>
+        <form action="" method="GET" id="form">
+            <h2>Let's do this!</h2>
+            <div class="form-row">
+                <div class="field">
+                    <label for="first-name">FIRST NAME</label>
+                    <input type="text" id="first-name" name="first-name">
+                </div>
+                <div class="field">
+                    <label for="last-name">LAST NAME</label>
+                    <input type="text" id="last-name" name="last-name">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="field">
+                    <label for="email">EMAIL</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="field">
+                    <label for="phone">PHONE NUMBER</label>
+                    <input type="tel" id="phone" name="phone-number">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="field">
+                    <label for="password">PASSWORD</label>
+                    <input type="password" id="password" name="password" minlength="6">
+                </div>
+                <div class="field">
+                    <label for="confirm-password">CONFIRM PASSWORD</label>
+                    <input type="password" id="confirm-password" name="confirm-password" minlength="6">
+                </div>
+            </div>
+        </form>
+        <div id="bottom">
+            <button type="submit" form="form">Create Account</button>
+            <div>Already have an account? <a href="" id="login">Log in</a></div>
+        </div>
+    </div>
+
+</body>
+</html>

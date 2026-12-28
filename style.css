@@ -1,0 +1,134 @@
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+  margin: 0;
+  padding: 0;
+  font-family: Helvetica, serif;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+}
+
+#image {
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+#image > img {
+    height: 100vh;
+    display: block;
+}
+
+#odin {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 25%;
+    background-color: rgb(15,15,15,0.5);
+    color: white;
+    width: 100%;
+    padding: 0.5em;
+    font-size: 3rem;
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#odin > img {
+    height: 1.5em;
+}
+
+#container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+#top {
+    padding: 8vh 12rem 2.25rem 3rem;
+    font-weight: bold;
+    font-size: 1.5em;
+    background-color: #eee;
+}
+
+p {
+    margin-top: 1.5em;
+}
+
+form {
+    padding: 1rem 12rem 2.25rem 3rem;
+}
+
+h2 {
+    margin-bottom: 1em;
+}
+
+label {
+    font-family: Ariel, Helvetica, sans-serif;
+    letter-spacing: 0.1em;
+    font-size: 0.75rem;
+}
+
+input {
+    display: block;
+    background-color: #fefefe;
+    border: 1px solid #E5E7EB;
+    font-size: 1.5rem;
+    border-radius: 0.3rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 5rem;
+    margin-bottom: 1rem;
+}
+
+input[type="password"]:user-invalid {
+    border-color: red;
+}
+
+input:focus {
+    box-shadow: 0 0 5px 2px grey;
+    border-color: blue;
+}
+
+#bottom {
+    padding: 1.5rem 12rem 2.25rem 3rem;
+    background-color: #eee;
+    flex: 1;
+}
+
+button {
+    background-color: lightsalmon;
+    padding: 1rem 4rem;
+    color: white;
+    border-radius: 0.5rem;
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+#login {
+    color: lightsalmon;
+    text-decoration: none;
+}
+
+#credit {
+    position: absolute;
+    color: black;
+    font-size: 0.75rem;
+    bottom: 0.75rem;
+}
+
+a {
+    color: black;
+}
