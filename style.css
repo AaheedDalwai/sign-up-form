@@ -87,6 +87,7 @@ input {
     width: 18rem;
     font-size: 0.9rem;
     border-radius: 0.3rem;
+    padding-left: 0.2rem;
 }
 
 .form-row {
