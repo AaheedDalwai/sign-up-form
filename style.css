@@ -37,15 +37,15 @@ body {
     background-color: rgb(15,15,15,0.5);
     color: white;
     width: 100%;
-    padding: 0.5em;
-    font-size: 3rem;
+    padding: 2vh 1vw;
+    font-size: 6vh;
     font-family: "Silkscreen", sans-serif;
     font-weight: 400;
     font-style: normal;
 }
 
 #odin > img {
-    height: 1.5em;
+    height: 8vh;
 }
 
 #container {
@@ -55,47 +55,47 @@ body {
 }
 
 #top {
-    padding: 8vh 12rem 2.25rem 3rem;
+    padding: 8vh 16vw 2vh 3vw;
     font-weight: bold;
-    font-size: 1.5em;
+    font-size: 3vh;
     background-color: #eee;
     height: 35vh;
 }
 
 p {
-    margin-top: 1.5em;
+    margin-top: 3vh;
 }
 
 form {
-    padding: 1rem 12rem 2.25rem 3rem;
-    height: 35vh;
+    padding: 2vh 16vw 2vh 3vw;
+    height: 32vh;
 }
 
 h2 {
-    margin-bottom: 1em;
+    margin-bottom: 3vh;
 }
 
 label {
     font-family: Ariel, Helvetica, sans-serif;
-    letter-spacing: 0.1em;
-    font-size: 0.75rem;
+    letter-spacing: 0.1vw;
+    font-size: 1.5vh;
 }
 
 input {
     display: block;
     background-color: #fefefe;
     border: 1px solid #E5E7EB;
-    height: 1.5rem;
-    width: 18rem;
-    font-size: 0.9rem;
-    border-radius: 0.3rem;
-    padding: 0 0.2rem 0 0.2rem;
+    height: 3vh;
+    width: 15vw;
+    font-size: 2vh;
+    border-radius: 0.5rem;
+    padding: 0.2vh 0.2vw;
 }
 
 .form-row {
     display: flex;
-    gap: 5rem;
-    margin-bottom: 1rem;
+    gap: 5vw;
+    margin-bottom: 2vh;
 }
 
 input[type="password"]:user-invalid {
@@ -108,7 +108,7 @@ input:focus {
 }
 
 #bottom {
-    padding: 1.5rem 12rem 2.25rem 3rem;
+    padding: 5vh 16vw 2vh 3vw;
     background-color: #eee;
     flex: 1;
     height: 30vh;
@@ -116,11 +116,11 @@ input:focus {
 
 button {
     background-color: lightsalmon;
-    padding: 1rem 4rem;
+    padding: 1.5vh 3vw;
     color: white;
     border-radius: 0.5rem;
-    font-size: 1.2rem;
-    margin-bottom: 1.5rem;
+    font-size: 2.5vh;
+    margin-bottom: 3vh;
 }
 
 #login {
